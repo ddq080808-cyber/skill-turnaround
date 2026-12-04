@@ -1,0 +1,11 @@
+# 系统与编辑器临时文件
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.bak
+
+# 日志与缓存
+*.log
+.cache/
+__pycache__/
